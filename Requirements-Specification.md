@@ -18,3 +18,5 @@
 * Manual mode shall allow the user to operate the saw-fence assembly as a normal chop saw, to cut material to length at 90-degree angles
 
 ###The system shall be accurate to +/-0.010 inches of nominal cut length
+
+##Cut Process Requirements
