@@ -20,3 +20,4 @@
 ###The system shall be accurate to +/-0.010 inches of nominal cut length
 
 ##Cut Process Requirements
+![Cut Process Flow Chart](cut_process.jpg)
