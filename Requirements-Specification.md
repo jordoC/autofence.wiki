@@ -4,6 +4,7 @@
 ###The system shall be implemented in the form of an automated fence solution:
 * The user shall enter length in the metric (mm) or imperial (inch) units of measure
 * The System shall automatically move the fence to the user-specified length without any further user intervention with the fence
+* The system shall allow for a maximum set time between to given lengths not to exceed 12*(delta)/second where delta = the distance between the old set point and the new set point in units of inches
 
 ###The user interface shall implement a touch screen interface
 * The interface shall be graphical in nature
